@@ -13,7 +13,7 @@ output_height = 28
 fps = 30
 
 os.system("")  # Enable ANSI escape codes
-cap = cv2.VideoCapture("855835-hd_1920_1080_30fps.mp4")
+cap = cv2.VideoCapture(0)
 
 print("Video opened?", cap.isOpened())  # Check video loaded
 
